@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">FNF AutoPlayer</string>
+    <string name="accessibility_desc">Permite que FNF AutoPlayer envíe toques automáticos sobre las flechas del juego.</string>
+
+    <string name="title">FNF AutoPlayer (Botplay externo)</string>
+    <string name="step_accessibility">1. Activar servicio de accesibilidad</string>
+    <string name="step_overlay">2. Permitir mostrar sobre otras apps</string>
+    <string name="step_calibrate">3. Calibrar posición de las 4 flechas</string>
+    <string name="step_start">4. Iniciar captura y auto-juego</string>
+
+    <string name="btn_accessibility">Abrir ajustes de accesibilidad</string>
+    <string name="btn_overlay">Conceder permiso de overlay</string>
+    <string name="btn_calibrate">Calibrar flechas</string>
+    <string name="btn_start">Iniciar</string>
+    <string name="btn_stop">Detener</string>
+
+    <string name="status_ready">Listo</string>
+    <string name="calibrate_hint">Arrastra los 4 puntos sobre los receptores (flechas fijas) de TU lado. Toca GUARDAR cuando estén alineados.</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+</resources>
